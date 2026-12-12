@@ -11,7 +11,7 @@ WORKDIR /download
 
 # Example: download JMX exporter + your config
 RUN curl -L -o jmx_prometheus_javaagent.jar \
-    https://github.com/prometheus/jmx_exporter/releases/download/1.5.0/jmx_prometheus_standalone-1.5.0.jar
+    https://github.com/prometheus/jmx_exporter/releases/download/1.7.0/jmx_prometheus_standalone-1.7.0.jar
 
 # ───────────── Final chiseled image ─────────────
 FROM ubuntu/jre:21-24.04_stable
